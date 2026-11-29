@@ -8,16 +8,22 @@
 </head>
 <body>
 <h1>Sarparast — Privacy Policy</h1>
-<p>Last updated: 6 November 2026. Sarparast is made by Nexvron ("we"). This policy covers the Sarparast app for Android and the Sarparast website (sarparast.nexyvron.workers.dev).</p>
+<p>Last updated: 29 November 2026. Sarparast is made by Nexvyron ("we"). This policy covers the Sarparast app for Android and the Sarparast website (sarparast.nexyvron.workers.dev).</p>
 
 <h2>Who holds your data</h2>
-<p>Each school runs Sarparast on its own computer. Student, parent and staff records — names, classes, attendance, results, fees, messages and documents — are stored on that school's computer and are controlled by the school. The app shows you the records the school has given your login access to. Questions about these records should go to your school.</p>
+<p>Sarparast is school management software. Each school has its own Sarparast server: on the school's own computer, on Sarparast's cloud server (Amazon Web Services, Sydney, Australia), or both, as the school chooses. Student, parent and staff records are stored on that school's server and are controlled by the school. The app shows you only the records the school has given your login access to. Questions about these records should go to your school.</p>
+
+<h2>What your school may keep in Sarparast</h2>
+<p>Depending on which parts of Sarparast the school uses, its records can include: names, classes and roll numbers; date of birth, gender, national ID (CNIC) and religion; addresses, phone numbers and email addresses; attendance, homework, exams, answers and results; fees, payments and purchase history; staff salary and bank details; messages, notices and complaints; documents and photos; and health and clinic records. The school enters or collects these to run the school.</p>
 
 <h2>What the app and website collect</h2>
 <ul>
-<li><b>Sign-in:</b> your school ID, email or phone and password, sent to your school's server to sign you in. Your password is never stored on your phone.</li>
+<li><b>Sign-in:</b> your school ID, user name or phone and password, sent to your school's server to sign you in. Your password is never stored on your phone.</li>
 <li><b>Connection details:</b> when you use Sarparast, your school's server notes the time, whether you used the app or a browser, and your phone's model and Android version, so the school and Sarparast support can help when something does not work.</li>
-<li><b>Help requests:</b> what you write in Help &amp; support, with the result of "Test my connection", is sent to Sarparast support (Nexvron) so we can answer you.</li>
+<li><b>Online exams:</b> if your school turns these on, an exam can take small photos with the front camera while you answer (to show the school it was you), record your spoken answer to a listening or oral question, and note which device was used. These go only to your school's server.</li>
+<li><b>Photos and files you choose:</b> for example a fee receipt or a homework file. They go only to your school's server.</li>
+<li><b>Notifications:</b> if you allow them, the app shows the school's notices on your phone. Nothing about you is sent to a notification service.</li>
+<li><b>Help requests:</b> what you write in Help &amp; support, with the result of "Test my connection", is sent to Sarparast support (Nexvyron) so we can answer you. When you use "Find and fix problems", its report (what it checked and fixed, your role, and whether you used the app or a browser) is sent to Sarparast support too.</li>
 <li><b>Family Pass payments:</b> for a payment in the app, Google Play handles your payment details; we receive only whether the pass is active. For a payment on the website, JazzCash or Easypaisa handle your payment details; we receive the transaction reference and amount. For a transfer, you send us the Transaction ID and, if you choose, your phone number.</li>
 </ul>
 
@@ -25,22 +31,32 @@
 <ul>
 <li>We do not sell personal data or show advertising.</li>
 <li>We do not track you across other apps or websites.</li>
-<li>We do not collect your location, contacts, photos or microphone. Photos or files you choose to upload (for example a fee receipt) go only to your school.</li>
+<li>We do not collect your location or contacts.</li>
+<li>The camera and microphone are used only when you take a photo, attach a file, or sit an exam that asks for them.</li>
 </ul>
 
 <h2>Sharing</h2>
-<p>Data is shared only with your school, with Nexvron for support and the Family Pass, and with the payment provider you choose (Google Play, JazzCash or Easypaisa), as described above.</p>
+<p>Data is shared only with your school; with Nexvyron for support, the Family Pass, the cloud server and backups; with the companies that run our services — Amazon Web Services (cloud server and backup storage, Sydney, Australia) and Cloudflare (the website and the address that finds your school) — who handle data only for us; and with the payment provider you choose (Google Play, JazzCash or Easypaisa).</p>
 
 <h2>Security</h2>
-<p>All connections use HTTPS encryption. Each school's data stays on that school's own computer and is backed up by the school.</p>
+<p>All connections use HTTPS encryption. Before a backup leaves the school's server it is locked (encrypted) with that school's own key; the stored copies in Amazon S3 are encrypted again by Amazon, and Amazon cannot read the school's data. Only people the school gives a login can see its records.</p>
 
 <h2>Children</h2>
-<p>Student logins are created by the school. A parent or the school can ask for a student's login to be removed at any time.</p>
+<p>Sarparast is used by schools, so students of all ages use it. Student logins are created by the school, never by the student. A parent or the school can ask for a student's login and records to be removed at any time.</p>
+
+<h2>How long data is kept</h2>
+<ul>
+<li><b>School records</b> are kept for as long as the school keeps them. When the school deletes a login or a record, it is removed from the school's server.</li>
+<li><b>Activity history</b> (who signed in and what changed) is kept for 1 year; read notifications for 180 days; sent messages for 1 year; attendance machine records for 2 years.</li>
+<li><b>Backups:</b> the school's server keeps its newest 14 automatic backups. The locked cloud backups are kept as the newest 14 plus one for each of the last 12 months; a deleted backup can be brought back for 30 more days and is then gone for good. So a deleted record can remain in a locked backup for up to about 13 months.</li>
+<li><b>Help requests</b> are kept so support can look back at earlier problems, and deleted when you ask.</li>
+<li><b>Family Pass payments:</b> the reference and amount are kept while the pass is active and as long as we need them for our accounts.</li>
+</ul>
 
 <h2>Deleting your data</h2>
-<p>Ask your school to delete your login and records, or write to Sarparast support from Help &amp; support in the app; we will pass the request to your school and delete any help requests we hold.</p>
+<p>Ask your school to delete your login and records, or write to Sarparast support from Help &amp; support in the app; we will pass the request to your school and delete any help requests we hold. Your login and records are then removed from the school's server; copies inside locked backups end as those backups expire (see above).</p>
 
 <h2>Contact</h2>
-<p>Nexvron — Sarparast support, through Help &amp; support in the app or website.</p>
+<p>Nexvyron — Sarparast support, through Help &amp; support in the app or website.</p>
 </body>
 </html>
